@@ -1,6 +1,6 @@
-# PROJECT_NAME
+# theory-detectors
 
-PROJECT_DESCRIPTION
+Principles of scintillation detectors and photomultiplier tubes. A work of the Theoretical Physics division.
 
 A project of [Innova Physics UPV](https://github.com/Innova-Physics-UPV), a student team of the Universitat Politècnica de València within Generación Espontánea. How the team works is in the [handbook](https://github.com/Innova-Physics-UPV/handbook).
 
